@@ -1,4 +1,6 @@
-### Susana soca y las constelación de *La Licorne*
+### Susana soca y la constelación de *La Licorne*
+
+![Susana Soca](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Susana_Soca.jpg/500px-Susana_Soca.jpg "Susana Soca")
 
 Susana Soca (1906-1959) fue una escritora, agitadora cultural y mecenas uruguaya que vivió entre Uruguay y Francia, y creó en torno suyo una red de vínculos intelectuales y artísticos entre Latinoamérica y Europa. Hija de Francisco Soca y Luisa Blanca Acevedo, creció en una familia acomodada de Montevideo como hija única y desde niña se codeó con la élite cultural uruguaya. Tuvo como mentor a Carlos Sabat Ercasty, y fue admiradora de María Eugenia Vaz Ferreira, a quien conoció siendo joven. Su casa fue sede de encuentros y tertulias. En ella recibió en una recepción al escritor Albert Camus, y por ella pasaron Jorge Luis Borges, Juan Carlos Onetti, Felisberto Hernández y Jules Supervielle, entre otros.
 
