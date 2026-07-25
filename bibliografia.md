@@ -33,4 +33,6 @@ Block de Behar, L. (2001). Abstract Art Between Images and Words: Vision and Div
 
 Cáceres, E. de. (1964). *Introducción a la lectura de Susana Soca*. s.n.
 
+Castro Morales, B. y Curell Aguilá, C. (2012). La Licorne de Susana Soca: una constelación de traductores entre París y Montevideo. *Lengua, lectura y política en la historia de la traducción en Hispanoamérica*, 41-52.
+
 Loustaunau, F. (1992). Susana Soca: La dame à la Licorne.* Revista Iberoamericana*, 58(160–161), 1015–1025. https://doi.org/10.5195/reviberoamer.1992.5088
