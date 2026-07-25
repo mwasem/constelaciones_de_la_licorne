@@ -8,4 +8,4 @@ Susana Soca es conocida por ser la editora de la revista La Licorne en su etapa 
 	
 Entre los colaboradores de la revista se encuentran miembros del grupo surrealista, como la artista plástica Valentine Hugo, que diseñó el logo de La Licorne, Paul Eluard, estrecho colaborador de la primera época, o Roger Caillois. También obtuvo para la revista textos del escritor ruso Boris Pasternak; a Susana Soca se le atribuye el haber sacado el manuscrito de Doctor Zivago de la Unión Soviética.
 
-En 1959 muere trágicamente en un accidente de avión, en un viaje de regreso a Uruguay. El númro póstumo de Entregas de la Licorne, organizado por Guido Castillo, recoge homenajes de escritores de todo el mundo, que agradecen el rol que la revista tuvo para el mundo de las letras y el puente que tendió entre América Latina y Europa.
+En 1959 muere trágicamente en un accidente de avión, en un viaje de regreso a Uruguay. El número póstumo de Entregas de la Licorne, organizado por Guido Castillo, recoge homenajes de escritores de todo el mundo, que agradecen el rol que la revista tuvo para el mundo de las letras y el puente que tendió entre América Latina y Europa.
